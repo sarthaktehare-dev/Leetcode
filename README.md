@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0292-nim-game](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0371-sum-of-two-integers) |
 | [0415-add-strings](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0415-add-strings) |
@@ -210,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/sarthaktehare-dev/Leetcode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
