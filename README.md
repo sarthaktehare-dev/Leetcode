@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3692-majority-frequency-characters](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3692-majority-frequency-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3870-count-commas-in-range](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -300,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/sarthaktehare-dev/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Queue
 |  |
 | ------- |
