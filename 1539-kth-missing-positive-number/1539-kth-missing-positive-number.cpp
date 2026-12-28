@@ -2,9 +2,9 @@ class Solution {
 public:
     int findKthPositive(vector<int>& arr, int k) {
         
-        vector<long long> ans;
+        vector<int> ans;
       
-      stack<long long> st;
+      stack<int> st;
 
       for(int i = arr.size()-1; i >= 0; i--){
         st.push(arr[i]);
