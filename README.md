@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0031-next-permutation) |
 | [0041-first-missing-positive](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0041-first-missing-positive) |
+| [0053-maximum-subarray](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0053-maximum-subarray) |
 | [0128-longest-consecutive-sequence](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0134-gas-station) |
 | [0169-majority-element](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0169-majority-element) |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0032-longest-valid-parentheses) |
+| [0053-maximum-subarray](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0509-fibonacci-number) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/sarthaktehare-dev/Leetcode/tree/master/0169-majority-element) |
 ## Number Theory
 |  |
